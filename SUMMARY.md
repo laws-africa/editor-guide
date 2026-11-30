@@ -87,6 +87,7 @@
 * [Marking up tables](markup-guide/marking-up-tables.md)
 * [Marking up links](markup-guide/marking-up-links.md)
 * [Marking up images](markup-guide/marking-up-images.md)
+* [Marking up fill-in fields (dots)](markup-guide/marking-up-fill-in-fields.md)
 * [Marking up footnotes](markup-guide/marking-up-footnotes.md)
 * [Marking up formatting](markup-guide/marking-up-formatting.md)
 * [Marking up insertions and deletions](markup-guide/marking-up-insertions-and-deletions.md)
