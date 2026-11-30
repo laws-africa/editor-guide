@@ -47,6 +47,8 @@
 | `{{^{{FOOTNOTE x}}}}`                  | A superscripted footnote reference                     |
 | `{{+ ins}}`                            | Inserted text                                          |
 | `{{- del}}`                            | Deleted text                                           |
+| `{{fillin}}` | A [blank form field (dots)](marking-up-fill-in-fields.md) to the end of the line |
+| `{{fillin{width 5em}}}` | A blank form field with an explicit width |
 
 ## Table markup
 
