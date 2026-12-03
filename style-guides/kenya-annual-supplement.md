@@ -86,3 +86,73 @@ Keep numbered structure as numbered structure. `BLOCKS` is for block content and
 The form class adjusts indentation only. It does not choose text size, alignment, padding or borders. Add those classes separately as needed. Numbered items and their continuation paragraphs retain their usual indentation, and long forms can continue over page breaks. Schedule headings and references retain their usual layout. Narrow tables keep their width but align with the form's left edge.
 
 Review existing forms and add the class to the appropriate supported wrapper; they are not marked automatically. Check the exported PDF after changing form markup.
+
+
+## Sandwich provisions
+
+A sandwich provision starts a sentence, interrupts it with numbered paragraphs or subparagraphs,
+and then continues the sentence afterwards. Use **`akn--sandwich`** on the existing provision
+that owns the interrupted sentence, for example `SEC`, `SUBSEC` or `PARA`.
+
+In the Annual Supplement PDF, the owner's separate continuation and closing prose starts at
+the page's left text margin, even when the owner is nested. The opening numbered line and the
+numbered children keep their usual layout. Unmarked child provisions and provisos do not
+inherit the sandwich treatment. Long provisions can still flow across page breaks.
+
+{% hint style="info" %}
+These classes control Kenya Annual Supplement PDF formatting. The normal web view and other
+PDF formats do not show this full dedent. Check the Annual Supplement export after editing.
+{% endhint %}
+
+### Example
+
+This invented example shows the markup and intended layout:
+
+```text
+SUBSEC.akn--sandwich (1)
+
+  A person who—
+
+  PARA (a)
+
+    holds a permit; and
+
+  PARA (b)
+
+    pays the prescribed fee,
+
+  may apply for registration.
+```
+
+![Illustration of Annual Supplement layout: the closing sentence returns to the page text margin while the numbered paragraphs remain indented.](../.gitbook/assets/sandwich-provision-layout.png)
+
+The closing sentence is indented under `SUBSEC`, at the same level as the `PARA` keywords.
+It therefore closes subsection (1); it is not part of paragraph (b).
+
+1. Identify the provision that owns the interrupted sentence.
+2. Add `.akn--sandwich` after its keyword, preserving any existing classes. For example,
+   `SUBSEC.akn--text-small` becomes `SUBSEC.akn--text-small.akn--sandwich`.
+3. Keep the numbered children inside that provision. Return to the owner's content indentation
+   for closing text, as in the example. Preserve the source order and legal scope.
+4. Save and check the Annual Supplement PDF. The opening line and list keep their layout;
+   the separate closing prose returns to the page text margin, with space before it.
+
+The same class also handles the owner's separate continuation prose between numbered groups.
+Do not add start/end markers or an extra wrapper. Do not move words to another legal provision,
+flatten numbered paragraphs, or use `QUOTE` solely to obtain an indentation effect. If the
+ownership is unclear, resolve the structure with a reviewer before applying the class.
+
+### Full dedent for one paragraph
+
+Use **`akn--full-dedent`** when an individual unnumbered paragraph needs to start at the page's
+left text margin independently of a sandwich marker:
+
+```text
+P.akn--full-dedent This continuation starts at the page text margin.
+```
+
+Put the paragraph text on the same line as `P.akn--full-dedent`, retaining the indentation
+needed to keep it inside its owning provision. This class resets both the paragraph's left
+indentation and its first-line indentation. It does not change the right edge, text size or
+alignment, or move the paragraph elsewhere in the document. Use it on a prose `P`, not as a
+replacement for a numbered `PARA`, and do not use it merely to imitate proviso formatting.

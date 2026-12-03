@@ -61,3 +61,15 @@
 | `{colspan 5}`            | After `TH` or `TC`, gives 5 as the total number of columns this cell will occupy                                   |
 | `{rowspan 5}`            | After `TH` or `TC`, gives 5 as the total number of rows this cell will occupy                                      |
 | `{colspan 2\|rowspan 3}` | After `TH` or `TC`, gives 2 as the total number of columns and 3 as the total number of rows this cell will occupy |
+
+
+## Kenya Annual Supplement formatting
+
+These classes affect Annual Supplement PDFs, not the normal web layout. See
+[Sandwich provisions](../style-guides/kenya-annual-supplement.md#sandwich-provisions)
+for placement, examples and guidance on preserving the provision's structure.
+
+| Markup | Use |
+| --- | --- |
+| `SUBSEC.akn--sandwich (1)` | Bring the owner's separate continuation and closing prose to the page text margin; also supported on `SEC` and `PARA` |
+| `P.akn--full-dedent Text` | Bring one unnumbered paragraph to the page text margin, without adding first-line indentation |
