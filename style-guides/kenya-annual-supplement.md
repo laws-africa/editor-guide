@@ -2,7 +2,7 @@
 
 This page describes the typography and form layout used in Kenya Law Annual Supplement PDFs. These are specific publication rules; they are not the defaults for every Indigo publication.
 
-For the shared table editor controls and markup, see [Working with tables](../how-tos/mark-up/tables/README.md) and [Marking up tables](../markup-guide/marking-up-tables.md).
+For the shared table editor controls and markup, see [Marking up tables](../markup-guide/marking-up-tables.md).
 
 ## Normal text and table sizes
 

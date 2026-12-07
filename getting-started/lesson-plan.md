@@ -16,7 +16,7 @@
 3. Questions
 4. [Terminology guide](terminology-guide.md)
 5. [Style guides](../style-guides/laws.africa.md)
-6. [Tables](../how-tos/mark-up/tables/)
+6. [Tables](../markup-guide/marking-up-tables.md)
 7. [Images](../how-tos/document-elements/images.md)
 8. [Links](../how-tos/mark-up/work-with-links.md)
 9. [Schedules and Annexes](../markup-guide/marking-up-schedules-annexes.md)
@@ -26,7 +26,7 @@
 
 1. Questions
 2. Editing a document: [Schedules and Annexes](../markup-guide/marking-up-schedules-annexes.md)
-3. Editing a document: [Tables](../how-tos/mark-up/tables/)
+3. Editing a document: [Tables](../markup-guide/marking-up-tables.md)
 4. Editing a document: [Images](../how-tos/document-elements/images.md)
 5. [Resolving editor warnings](../editors/editor-warnings.md)
 6. [Special keywords](/broken/pages/-Lrj4WPrBeiNrZRyx68u)
