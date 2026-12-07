@@ -40,7 +40,7 @@ Always prefer comparing against the original publication document; only compare 
    * Check indents, especially of dangling text after the end of a list of paragraphs.
    * Briefly scan the text for OCR errors – but no need to check word for word.
      * If you notice multiple OCR errors in one document, pause what you're doing and alert the team. The document may need to be re-converted — maybe a whole batch of them!
-9. You may also need to insert a [table](../how-tos/mark-up/tables/), insert an [image](../how-tos/document-elements/images.md), or work with [Schedules](../markup-guide/marking-up-schedules-annexes.md).
+9. You may also need to insert a [table](../markup-guide/marking-up-tables.md#how-to-insert-a-table-in-edit-mode), insert an [image](../how-tos/document-elements/images.md), or work with [Schedules](../markup-guide/marking-up-schedules-annexes.md).
 10. Before submitting the task for review:&#x20;
     * [Resolve all editor warnings](editor-warnings.md).
     * Check the [Reviewer checklist](reviewer-checklist.md).

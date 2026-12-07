@@ -98,7 +98,7 @@ will look like this in View mode:
 
 ## Text size and alignment classes
 
-Formatting classes set the text size or alignment of a whole table, an individual cell or a paragraph. You can use the [table editor controls](../how-tos/mark-up/tables/README.md#how-to-edit-a-table) for tables and selected cells. There are no general paragraph size or alignment toolbar controls at present; existing paragraph classes are preserved when editing a table.
+Formatting classes set the text size or alignment of a whole table, an individual cell or a paragraph. You can use the [table editor controls](marking-up-tables.md#how-to-edit-a-table) for tables and selected cells. There are no general paragraph size or alignment toolbar controls at present; existing paragraph classes are preserved when editing a table.
 
 In markup, add a full stop and the class name immediately after a keyword. Separate multiple classes with full stops, without spaces. For example, `TABLE.akn--text-small.akn--text-justify` makes the table text Small and justified. See [Marking up tables](marking-up-tables.md#formatting-tables-and-cells) for a complete example.
 

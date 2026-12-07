@@ -1,0 +1,5 @@
+redirects:
+  how-tos/mark-up/tables: markup-guide/marking-up-tables.md
+  how-tos/tables: markup-guide/marking-up-tables.md
+  how-tos/mark-up/tables/table-errors: how-tos/mark-up/tables/table-errors.md
+  how-tos/tables/table-errors: how-tos/mark-up/tables/table-errors.md
